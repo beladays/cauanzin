@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cauanzin | LOUD Valorant</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#0b0b0b;
+      color:white;
+    }
+
+    nav{
+      position:fixed;
+      width:100%;
+      top:0;
+      left:0;
+      padding:20px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      background:rgba(0,0,0,0.7);
+      backdrop-filter:blur(10px);
+      z-index:1000;
+    }
+
+    nav h2{
+      color:#00ff88;
+      font-size:28px;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:30px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      transition:.3s;
+    }
+
+    nav a:hover{
+      color:#00ff88;
+    }
+
+    header{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+      background:
+      linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.8)),
+      url('https://images.alphacoders.com/130/1301529.jpeg');
+      background-size:cover;
+      background-position:center;
+    }
+
+    .hero h1{
+      font-size:80px;
+      color:#00ff88;
+      margin-bottom:15px;
+    }
+
+    .hero p{
+      font-size:24px;
+      color:#ddd;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:15px 35px;
+      background:#00ff88;
+      color:#000;
+      font-weight:bold;
+      border-radius:10px;
+      text-decoration:none;
+      transition:.3s;
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+      background:white;
+    }
+
+    section{
+      padding:100px 10%;
+    }
+
+    .title{
+      text-align:center;
+      font-size:45px;
+      margin-bottom:60px;
+      color:#00ff88;
+    }
+
+    .about{
+      display:flex;
+      align-items:center;
+      gap:50px;
+      flex-wrap:wrap;
+    }
+
+    .about img{
+      width:350px;
+      border-radius:20px;
+      border:4px solid #00ff88;
+    }
+
+    .about-text{
+      flex:1;
+    }
+
+    .about-text h3{
+      font-size:35px;
+      margin-bottom:20px;
+    }
+
+    .about-text p{
+      color:#ccc;
+      line-height:1.8;
+      font-size:18px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:#141414;
+      padding:35px;
+      border-radius:20px;
+      border:1px solid #222;
+      transition:.4s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      border-color:#00ff88;
+    }
+
+    .card h3{
+      color:#00ff88;
+      margin-bottom:15px;
+      font-size:24px;
+    }
+
+    .card p{
+      color:#bbb;
+      line-height:1.7;
+    }
+
+    .stats{
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+      gap:30px;
+    }
+
+    .stat-box{
+      width:220px;
+      background:#141414;
+      padding:40px 20px;
+      border-radius:20px;
+      text-align:center;
+      border:1px solid #222;
+    }
+
+    .stat-box h2{
+      color:#00ff88;
+      font-size:50px;
+      margin-bottom:10px;
+    }
+
+    .stat-box p{
+      color:#ccc;
+    }
+
+    footer{
+      background:#050505;
+      text-align:center;
+      padding:30px;
+      color:#777;
+      border-top:1px solid #111;
+    }
+
+    @media(max-width:768px){
+
+      .hero h1{
+        font-size:50px;
+      }
+
+      .hero p{
+        font-size:18px;
+      }
+
+      nav{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      nav ul{
+        gap:15px;
+      }
+
+      .about{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .about img{
+        width:100%;
+        max-width:320px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <h2>LOUD</h2>
+
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#carreira">Carreira</a></li>
+      <li><a href="#stats">Stats</a></li>
+    </ul>
+  </nav>
+
+  <header>
+
+    <div class="hero">
+
+      <h1>CAUANZIN</h1>
+
+      <p>Jogador Profissional de Valorant da LOUD</p>
+
+      <a href="#sobre" class="btn">Explorar</a>
+
+    </div>
+
+  </header>
+
+  <section id="sobre">
+
+    <h2 class="title">Sobre o Player</h2>
+
+    <div class="about">
+
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Fronalpstock_big.jpg">
+      <div class="about-text">
+
+        <h3>Cauan "Cauanzin" Pereira</h3>
+
+        <p>
+          Cauanzin é um jogador brasileiro profissional de Valorant e um dos
+          principais nomes da LOUD. Conhecido pela sua gameplay agressiva,
+          mira precisa e inteligência tática, o jogador ganhou destaque
+          internacional atuando como iniciador no competitivo.
+        </p>
+
+        <br>
+
+        <p>
+          Ele entrou para a LOUD em 2022 após se destacar pela NIP e ajudou
+          a organização a conquistar grandes campanhas no cenário mundial.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="carreira">
+
+    <h2 class="title">Carreira</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>NIP</h3>
+
+        <p>
+          Cauanzin começou sua trajetória competitiva se destacando na
+          Ninjas in Pyjamas, chamando atenção pelo talento precoce.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>LOUD</h3>
+
+        <p>
+          Em 2022, entrou para a LOUD Valorant e rapidamente virou uma peça
+          importante da equipe brasileira.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>VCT Americas</h3>
+
+        <p>
+          Participou de grandes campeonatos internacionais representando o
+          Brasil no cenário competitivo de Valorant.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="stats">
+
+    <h2 class="title">Estatísticas</h2>
+
+    <div class="stats">
+
+      <div class="stat-box">
+        <h2>20</h2>
+        <p>Anos</p>
+      </div>
+
+      <div class="stat-box">
+        <h2>LOUD</h2>
+        <p>Equipe Atual</p>
+      </div>
+
+      <div class="stat-box">
+        <h2>BR</h2>
+        <p>Nacionalidade</p>
+      </div>
+
+      <div class="stat-box">
+        <h2>VCT</h2>
+        <p>Competitivo</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 • Fan Portfolio do Cauanzin LOUD Valorant
+  </footer>
+
+</body>
+</html>
